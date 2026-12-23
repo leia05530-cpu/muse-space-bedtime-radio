@@ -1,0 +1,24 @@
+{
+  "spec": "1",
+  "name": "睡前故事电台",
+  "version": "1.0.0",
+  "category": "游戏娱乐",
+  "tags": [
+    "睡前故事",
+    "朗读",
+    "电台"
+  ],
+  "summary": "睡前故事生成朗读，还能续写下一章",
+  "requiredApps": [],
+  "cover": "screenshots/01.png",
+  "author": {
+    "name": "leia05530-cpu",
+    "inviteCode": "",
+    "links": {
+      "x": "",
+      "xiaohongshu": "",
+      "bilibili": "",
+      "douyin": ""
+    }
+  }
+}
